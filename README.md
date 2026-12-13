@@ -1,6 +1,6 @@
 # 2026 HVAC Quote Red-Flag Checklist & Open-Source Load CLI
 
-> Field-verified open-source Python CLI + homeowner/contractor reference maintained by **[HVACLoadLab](https://hvacloadlab.com/)** — free interactive HVAC load calculators, NEC 440 breaker/wire sizers, and our free **[2026 HVAC Quote Red-Flag Auditor](https://hvacloadlab.com/quote-auditor/)**.
+> Field-verified open-source Python CLI + homeowner/contractor reference maintained by **[HVACLoadLab](https://hvacloadlab.com/)** — free interactive HVAC load calculators, NEC 440 & NEC 424.3(B) breaker/wire sizers, and our free **[2026 HVAC Quote Red-Flag Auditor](https://hvacloadlab.com/quote-auditor/)**.
 
 ## Quickstart: Run the Open-Source BTU & Airflow CLI (Zero Dependencies)
 
@@ -15,15 +15,29 @@ Recommended Mini-Split: 24,000 BTU (2.0 Ton)
 Target Airflow:         800 CFM (@ 400 CFM/ton)
 ```
 
-## Free Interactive Web Tools (Zero Login, 100% Client-Side)
+---
 
-| Tool | What It Solves | Direct Link |
-| :--- | :--- | :--- |
-| **HVAC Quote Red-Flag Auditor (2026)** | Paste a contractor bid to scan 12 critical install safeguards, check 2026 fair pricing & generate a follow-up email | [Launch Quote Auditor](https://hvacloadlab.com/quote-auditor/) |
-| **Mini-Split BTU & Climate Zone Sizer** | Sizes ductless mini-splits using IECC Climate Zones 1–7, ceiling height & insulation multipliers | [Launch Mini-Split Sizer](https://hvacloadlab.com/calculators/mini-split-size-calculator/) |
-| **NEC 440 Wire & Breaker Calculator** | Matches manufacturer MCA/MOP nameplate ratings with copper AWG ampacity & 3% voltage drop | [Launch NEC Wire Tool](https://hvacloadlab.com/calculators/mini-split-breaker-wire-size-calculator/) |
-| **Heat Pump vs. Gas Furnace Break-Even** | Calculates exact seasonal COP break-even point using local $/kWh vs. $/Therm rates | [Launch Fuel Cost Tool](https://hvacloadlab.com/calculators/heat-pump-vs-gas-furnace-calculator/) |
-| **HVAC $5,000 Rule (Repair vs. Replace)** | Evaluates Age × Repair Cost + R-22/R-410A phaseout penalties | [Launch Repair vs. Replace](https://hvacloadlab.com/calculators/hvac-repair-vs-replace-calculator/) |
+## Live Free Browser Tools (Zero Login, 100% Client-Side)
+
+- **[HVAC Quote Red-Flag Auditor (12 Field Checks & 2026 Fair Prices)](https://hvacloadlab.com/quote-auditor/)** — Scan contractor bids against 12 critical installation safeguards, check 2026 fair pricing ranges, and generate a technical follow-up email.
+- **[Mini-Split & Ductless AC Cost Calculator](https://hvacloadlab.com/costs/mini-split-installation-cost/)** — Estimate single-zone and multi-zone ductless equipment, line-set, electrical whip, and licensed installation costs.
+- **[NEC 440 Mini-Split Amps, Wire & Breaker Calculator](https://hvacloadlab.com/calculators/mini-split-breaker-wire-size-calculator/)** — Match manufacturer MCA/MOP nameplate ratings with NEC-compliant copper AWG ampacity, breaker sizing, and 3% voltage drop limits.
+- **[240V Garage Heater Size & NEC 424 Breaker Calculator](https://hvacloadlab.com/calculators/garage-heater-size-breaker-calculator/)** — Size garage heating wattage by square footage, insulation, and climate zone with NEC Article 424.3(B) 125% continuous-load wire and breaker calculations.
+- **[Electric Tankless Water Heater GPM & Multi-40A Panel Calculator](https://hvacloadlab.com/calculators/tankless-water-heater-size-breaker-calculator/)** — Calculate simultaneous fixture GPM, temperature-rise kW demand, and multi-pole 40A breaker / 200A panel capacity requirements.
+- **[DIY Mini-Split Vacuum, Micron & Flare Tool Checklist](https://hvacloadlab.com/guides/diy-mini-split-install-tool-kit/)** — Field checklist covering torque-wrench flare specs, dry nitrogen pressure testing, and sub-500 micron vacuum decay verification.
+- **[Mini-Split BTU & Climate Zone Sizer](https://hvacloadlab.com/calculators/mini-split-size-calculator/)** — Size ductless mini-splits using IECC Climate Zones 1–7, ceiling height, and envelope insulation multipliers.
+- **[Heat Pump vs. Gas Furnace Break-Even Calculator](https://hvacloadlab.com/calculators/heat-pump-vs-gas-furnace-calculator/)** — Compare seasonal COP break-even cost using local $/kWh vs. $/Therm utility rates.
+- **[HVAC $5,000 Rule (Repair vs. Replace) Calculator](https://hvacloadlab.com/calculators/hvac-repair-vs-replace-calculator/)** — Evaluate Equipment Age × Repair Cost alongside R-22 / R-410A refrigerant phaseout economics.
+
+---
+
+## Engineering Standards Referenced
+
+- **ACCA Manual J (8th Edition)** — Room-by-room residential sensible and latent heat gain/loss load methodology (replacing outdated "500 sq ft per ton" rules of thumb).
+- **NEC Article 440 (Air-Conditioning and Refrigerating Equipment)** — Hermetic refrigerant motor-compressor branch-circuit selection using nameplate Minimum Circuit Ampacity (MCA), Maximum Overcurrent Protection (MOP), and NEC 440.14 disconnect sightline rules.
+- **NEC Article 424.3(B) (Fixed Electric Space-Heating Equipment)** — 125% continuous-load branch-circuit conductor and overcurrent device sizing for 240V electric garage and space heaters.
+- **DOE SEER2 / HSPF2 (M1 Testing Standard)** — Regional minimum efficiency ratings and total external static pressure (TESP) testing conditions for residential split systems and heat pumps.
+- **AHRI Directory & Federal Section 25C** — AHRI matched-system certification verification for heat pump and central AC efficiency credits.
 
 ---
 
